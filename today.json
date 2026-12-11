@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-11",
+ "day_type": "訓練日(練背)",
+ "target_type": "減脂訓練日(P140)",
+ "last_meal": "練後",
+ "updated": "12/11 21:47",
+ "kcal": {
+  "target": 2000,
+  "eaten": 1938,
+  "left": 62,
+  "pct": 97,
+  "status": "green",
+  "color": "#2E9E5B"
+ },
+ "P": {
+  "target": 140,
+  "eaten": 145,
+  "left": -5,
+  "pct": 104,
+  "status": "green",
+  "color": "#2E9E5B"
+ },
+ "C": {
+  "target": 235,
+  "eaten": 195,
+  "left": 40,
+  "pct": 83,
+  "status": "green",
+  "color": "#2E9E5B"
+ },
+ "F": {
+  "target": 55,
+  "eaten": 59,
+  "left": -4,
+  "pct": 107,
+  "status": "orange",
+  "color": "#E8891C"
+ }
+}
