@@ -1,39 +1,39 @@
 {
- "date": "2026-12-12",
- "day_type": "休息日",
- "target_type": "減脂休息日",
- "last_meal": "",
- "updated": "12/12 01:49",
+ "date": "2026-12-11",
+ "day_type": "訓練日(練背)",
+ "target_type": "減脂訓練日(P140)",
+ "last_meal": "練後",
+ "updated": "12/12 01:54",
  "kcal": {
-  "target": 1750,
-  "eaten": 0,
-  "left": 1750,
-  "pct": 0,
+  "target": 2000,
+  "eaten": 1938,
+  "left": 62,
+  "pct": 97,
   "status": "green",
   "color": "#2E9E5B"
  },
  "P": {
   "target": 140,
-  "eaten": 0,
-  "left": 140,
-  "pct": 0,
-  "status": "red",
-  "color": "#D64541"
+  "eaten": 145,
+  "left": -5,
+  "pct": 104,
+  "status": "green",
+  "color": "#2E9E5B"
  },
  "C": {
-  "target": 165,
-  "eaten": 0,
-  "left": 165,
-  "pct": 0,
+  "target": 235,
+  "eaten": 195,
+  "left": 40,
+  "pct": 83,
   "status": "green",
   "color": "#2E9E5B"
  },
  "F": {
-  "target": 60,
-  "eaten": 0,
-  "left": 60,
-  "pct": 0,
-  "status": "green",
-  "color": "#2E9E5B"
+  "target": 55,
+  "eaten": 59,
+  "left": -4,
+  "pct": 107,
+  "status": "orange",
+  "color": "#E8891C"
  }
 }
